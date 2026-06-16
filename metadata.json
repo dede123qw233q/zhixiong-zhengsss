@@ -1,0 +1,11 @@
+{
+  "name": "Shopify AI SaaS ERP & CRM Platform",
+  "description": "Enterprise-grade Shopify SaaS ERP + CRM + AI Agent platform with integrated App Market, Developer Center, AI employees, and RBAC support.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
